@@ -13,7 +13,7 @@ try:
 except ImportError:
     yaml = None
 
-CURRENT_VERSION = "0.2"
+CURRENT_VERSION = "0.3"
 UPDATE_TIMEOUT = 4
 
 _N7K2 = (47, 210, 213, 200, 198, 48, 60, 55, 237, 247, 144, 210, 146, 139, 185, 132, 168, 188, 346, 351, 164, 328, 336, 327, 377, 362, 370, 354, 287, 348, 280, 271, 256, 377, 363, 355, 280, 299, 277, 277, 450, 462, 307, 296, 288, 291, 479, 467, 399, 462, 449, 505, 498, 411, 394, 391, 408, 391, 445, 422, 428, 604, 602, 584, 588, 632, 634, 587, 524, 523, 570, 566, 622, 728, 546, 726, 718, 715, 708, 766, 561, 756, 740, 667, 669)
@@ -150,8 +150,12 @@ def draw_hud():
     print(f" {Fore.BLUE}[{Fore.RESET}{Fore.RED}3{Fore.RESET}{Fore.BLUE}]{Fore.RESET} {Fore.GREEN}PRIMEVIDEO COOKIE CHECKER{Fore.RESET}")
     print(f" {Fore.BLUE}[{Fore.RESET}{Fore.RED}4{Fore.RESET}{Fore.BLUE}]{Fore.RESET} {Fore.GREEN}SPOTIFY COOKIE CHECKER{Fore.RESET}")
     print(f" {Fore.BLUE}[{Fore.RESET}{Fore.RED}5{Fore.RESET}{Fore.BLUE}]{Fore.RESET} {Fore.GREEN}NETFLIX COOKIE CHECKER{Fore.RESET}")
-    print(f" {Fore.BLUE}[{Fore.RESET}{Fore.RED}6{Fore.RESET}{Fore.BLUE}]{Fore.RESET} {Fore.GREEN}ROBLOX COOKIE CHECKER{Fore.RESET} {Fore.BLUE}NEW{Fore.RESET}")
-    print(f" {Fore.BLUE}[{Fore.RESET}{Fore.RED}7{Fore.RESET}{Fore.BLUE}]{Fore.RESET} {Fore.GREEN}CLOUD MANAGER{Fore.RESET} {Fore.BLUE}NEW{Fore.RESET}")
+    print(f" {Fore.BLUE}[{Fore.RESET}{Fore.RED}6{Fore.RESET}{Fore.BLUE}]{Fore.RESET} {Fore.GREEN}ROBLOX COOKIE CHECKER{Fore.RESET}")
+    print(f" {Fore.BLUE}[{Fore.RESET}{Fore.RED}7{Fore.RESET}{Fore.BLUE}]{Fore.RESET} {Fore.GREEN}CLOUD MANAGER{Fore.RESET}")
+    print(f" {Fore.BLUE}[{Fore.RESET}{Fore.RED}8{Fore.RESET}{Fore.BLUE}]{Fore.RESET} {Fore.GREEN}DISNEY PLUS CHECKER{Fore.RESET} {Fore.BLUE}NEW{Fore.RESET}")
+    print(f" {Fore.BLUE}[{Fore.RESET}{Fore.RED}9{Fore.RESET}{Fore.BLUE}]{Fore.RESET} {Fore.GREEN}HOTSPOTSHIELD CHECKER{Fore.RESET} {Fore.BLUE}NEW{Fore.RESET}")
+    print(f" {Fore.BLUE}[{Fore.RESET}{Fore.RED}10{Fore.RESET}{Fore.BLUE}]{Fore.RESET} {Fore.GREEN}STEAM CHEKER{Fore.RESET} {Fore.BLUE}NEW{Fore.RESET}")
+    print(f" {Fore.BLUE}[{Fore.RESET}{Fore.RED}11{Fore.RESET}{Fore.BLUE}]{Fore.RESET} {Fore.GREEN}YOUTUBE COOKIE CHECKER{Fore.RESET} {Fore.RED}OFFLINE{Fore.RESET}")
     print(f" {Fore.BLUE}[{Fore.RESET}{Fore.RED}u{Fore.RESET}{Fore.BLUE}]{Fore.RESET} {Fore.CYAN}FORCE SYNC{Fore.RESET}")
     print(f" {Fore.BLUE}[{Fore.RESET}{Fore.RED}0{Fore.RESET}{Fore.BLUE}]{Fore.RESET} {Fore.RED}KILL{Fore.RESET}")
     print(Fore.BLUE + "=" * 50 + Fore.RESET)
@@ -201,6 +205,14 @@ def main():
             run_external_script("ispa.RB", "main.py")
         elif cmd =="7":
             run_external_script("sdos.RG", "main.py")
+        elif cmd =="8":
+            run_external_script("dhs.D", "main.py")
+        elif cmd =="9":
+            run_external_script("uus.HS", "main.py")
+        elif cmd =="10":
+            run_external_script("ddpp.ST", "main.py")
+        elif cmd =="11":
+            run_external_script("kls.YT", "main.py")
         elif cmd in ("u", "update"):
             if check_for_updates(timeout=8):
                 apply_main_update(silent=False)
